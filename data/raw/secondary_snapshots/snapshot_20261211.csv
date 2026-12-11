@@ -1,0 +1,4 @@
+secondary_get_in,listing_count_est,obs_source,snapshot_date,search_url,event_url,fixture_date,home,away,fixture_id,track,horizon_days
+202.0,12,stubhub_uk_live,2026-12-11,https://www.stubhub.co.uk/find/s/?q=Coventry%20City%20Aston%20Villa%20tickets,,2026-12-12,Coventry City,Aston Villa,cov-2627-h08,pl_coventry,1
+67.0,12,stubhub_uk_live,2026-12-11,https://www.stubhub.co.uk/find/s/?q=Coventry%20City%20Chelsea%20tickets,,2026-12-26,Coventry City,Chelsea,cov-2627-h09,pl_coventry,15
+101.0,12,stubhub_uk_live,2026-12-11,https://www.stubhub.co.uk/find/s/?q=Coventry%20City%20Brentford%20tickets,,2026-12-30,Coventry City,Brentford,cov-2627-h10,pl_coventry,19
