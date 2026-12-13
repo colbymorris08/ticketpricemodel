@@ -1,0 +1,4 @@
+secondary_get_in,listing_count_est,obs_source,snapshot_date,fixture_date,home,away,days_out,fixture_id,track,horizon_days,search_url,event_url
+96.5,28,pl_tier_prior,2026-12-13,2026-12-26,Coventry City,Chelsea,13.0,cov-2627-h09,pl_coventry,13,,
+101.0,12,stubhub_uk_live,2026-12-13,2026-12-30,Coventry City,Brentford,,cov-2627-h10,pl_coventry,17,https://www.stubhub.co.uk/find/s/?q=Coventry%20City%20Brentford%20tickets,
+108.0,12,stubhub_uk_live,2026-12-13,2027-01-16,Coventry City,Everton,,cov-2627-h11,pl_coventry,34,https://www.stubhub.co.uk/find/s/?q=Coventry%20City%20Everton%20tickets,
