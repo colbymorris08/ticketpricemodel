@@ -1,0 +1,44 @@
+[
+  {
+    "secondary_get_in":99.0,
+    "listing_count_est":132,
+    "obs_source":"stubhub_uk_live",
+    "snapshot_date":"2026-12-15",
+    "search_url":"https:\/\/www.stubhub.co.uk\/find\/s\/?q=Coventry%20City%20Chelsea%20tickets",
+    "event_url":"",
+    "fixture_date":"2026-12-26",
+    "home":"Coventry City",
+    "away":"Chelsea",
+    "fixture_id":"cov-2627-h09",
+    "track":"pl_coventry",
+    "horizon_days":11
+  },
+  {
+    "secondary_get_in":101.0,
+    "listing_count_est":12,
+    "obs_source":"stubhub_uk_live",
+    "snapshot_date":"2026-12-15",
+    "search_url":"https:\/\/www.stubhub.co.uk\/find\/s\/?q=Coventry%20City%20Brentford%20tickets",
+    "event_url":"",
+    "fixture_date":"2026-12-30",
+    "home":"Coventry City",
+    "away":"Brentford",
+    "fixture_id":"cov-2627-h10",
+    "track":"pl_coventry",
+    "horizon_days":15
+  },
+  {
+    "secondary_get_in":108.0,
+    "listing_count_est":12,
+    "obs_source":"stubhub_uk_live",
+    "snapshot_date":"2026-12-15",
+    "search_url":"https:\/\/www.stubhub.co.uk\/find\/s\/?q=Coventry%20City%20Everton%20tickets",
+    "event_url":"",
+    "fixture_date":"2027-01-16",
+    "home":"Coventry City",
+    "away":"Everton",
+    "fixture_id":"cov-2627-h11",
+    "track":"pl_coventry",
+    "horizon_days":32
+  }
+]
